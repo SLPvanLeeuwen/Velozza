@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             merchGrid.innerHTML += `
                 <div class="merch-card bg-zinc-900 border border-white/5 rounded-lg overflow-hidden flex flex-col transition hover:border-red-500/60 shadow-xl">
-                    <img src="${p.image || 'materiaal/placeholder.webp'}" class="w-full aspect-square object-cover">    
+                    <img src="${p.image || 'materiaal/placeholder.webp'}" class="w-full aspect-square object-contain p-4 bg-zinc-950/50">    
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-xl font-bold text-white">${p.name}</h3>
                         <p class="text-sm text-gray-400 mt-2 flex-grow">${p.description || ''}</p>
